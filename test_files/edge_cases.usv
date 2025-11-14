@@ -1,0 +1,6 @@
+Field1\u001FField2\u001FField3\u001E
+Normal Data\u001F\u001FEmpty field in middle\u001E
+Starts Empty\u001FSecond Field\u001F\u001E
+\u001F\u001FAll Empty\u001E
+Text with\nNewlines\u001FTab\tSeparated\u001FRegular\u001E
+Unicode: ñáéíóú\u001FEmoji: 🦀\u001FSpecial chars: !@#$%^&*()\u001E
